@@ -4,27 +4,6 @@ Desarrollo aplicaciones web, conecto sistemas por medio de API y convierto datos
 
 **[Portafolio](https://millodev.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/rub%C3%A9n-castro-villegas-97a643268/)** &nbsp;·&nbsp; **[Correo](mailto:2828rubencastro@gmail.com)**
 
-## 🚀 Proyectos
-
-### Módulo web de noticias
-Módulo completo para que una plataforma de gestión agrícola comunique novedades a sus usuarios, con administración por empresa y rol.<br>
-`Vue.js` `NestJS` `MySQL` `Swagger`
-
-### App de reportería Jira + Tempo
-Aplicación de escritorio que reúne tiquetes y horas en tableros con filtros y exportación a Excel. Reemplazó una revisión manual, tiquete por tiquete.<br>
-`Python` `PySide6` `API REST`
-
-### Asistente de inteligencia artificial
-Base de conocimiento y reglas de uso para que el asistente de la plataforma responda consultas cotidianas de los usuarios.<br>
-`Prompt engineering` `Markdown`
-
-<sub>Estos tres proyectos los desarrollé en S&G Solutions (Panal 360) durante mi práctica profesional, 2026.</sub>
-
-### Otros proyectos
-- **[Portafolio web](https://millodev.github.io)**: hecho desde cero, sin frameworks, con diseño responsivo y modo oscuro.
-- **Sistema de bases de datos**: esquema normalizado, procedimientos almacenados y reportes en MySQL.
-- **Red corporativa simulada**: enrutamiento estático, DHCP y VLANs en Cisco Packet Tracer.
-
 ## 🛠️ Tecnologías
 
 | Área | Herramientas |
