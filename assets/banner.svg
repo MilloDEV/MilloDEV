@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Rubén Castro, Ingeniero en Sistemas Computacionales">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#10243A"/></linearGradient>
+<radialGradient id="fade"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="soft"><rect width="1200" height="320" fill="url(#fade)"/></mask>
 <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2B4A66" opacity=".55"/></pattern>
 <clipPath id="win"><rect x="40" y="72" width="326" height="72"/></clipPath>
 </defs>
 <style>.m{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace}.s{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.c{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.c{animation:none}}
 .s1{animation:d10 10s steps(10) infinite}.s2{animation:d6 60s steps(6) infinite}.m1{animation:d10 600s steps(10) infinite}.m2{animation:d6 3600s steps(6) infinite}.h1{animation:d10 36000s steps(10) infinite}@keyframes d10{to{transform:translateY(-800px)}}@keyframes d6{to{transform:translateY(-480px)}}</style>
-<rect width="1200" height="320" rx="16" fill="url(#bg)"/>
-<rect width="1200" height="320" rx="16" fill="url(#dots)"/>
+<rect width="1200" height="320" rx="16" fill="#0D1117"/>
+<rect width="1200" height="320" fill="url(#dots)" mask="url(#soft)"/>
 <text x="64" y="92" class="m" font-size="22" fill="#4FD1B5">&gt; whoami</text>
 <text x="62" y="164" class="s" font-size="64" font-weight="700" fill="#F2F7FB">Rubén Castro</text>
 <text x="64" y="210" class="s" font-size="27" fill="#A9BFD3">Ingeniero en Sistemas Computacionales</text>
 <text x="64" y="262" class="m" font-size="20" fill="#4FD1B5">web · API · datos</text>
 <rect x="276" y="245" width="11" height="22" fill="#4FD1B5" class="c"/>
 <g transform="translate(730 52)">
-<rect width="406" height="216" rx="12" fill="#0A101B" stroke="#2B4A66"/>
+<rect width="406" height="216" rx="12" fill="#161B22" stroke="#30363D"/>
 <circle cx="24" cy="22" r="5" fill="#E5706B"/><circle cx="42" cy="22" r="5" fill="#E8B955"/><circle cx="60" cy="22" r="5" fill="#5DBB7A"/>
 <text x="382" y="28" text-anchor="end" class="m" font-size="16" fill="#A9BFD3">tiempo en mi perfil</text>
 <g clip-path="url(#win)" class="m" font-size="64" text-anchor="middle" fill="#F2F7FB">
