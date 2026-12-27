@@ -2,7 +2,7 @@
 
 Desarrollo aplicaciones web, conecto sistemas por medio de API y convierto datos dispersos en herramientas fáciles de usar. Me interesa todo el recorrido: desde el modelo de datos hasta la pantalla que ve el usuario.
 
-**[Portafolio](https://millodev.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/rub%C3%A9n-castro-villegas-97a643268/)** &nbsp;·&nbsp; **[Correo](mailto:2828rubencastro@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/rub%C3%A9n-castro-villegas-97a643268/)**
 
 ## 🛠️ Tecnologías
 
